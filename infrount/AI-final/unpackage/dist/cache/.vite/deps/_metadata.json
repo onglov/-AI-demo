@@ -1,0 +1,15 @@
+{
+  "hash": "c1bd1d54",
+  "configHash": "22208fcc",
+  "lockfileHash": "f55eaf44",
+  "browserHash": "3545da43",
+  "optimized": {
+    "markdown-it": {
+      "src": "../../../../../node_modules/markdown-it/index.mjs",
+      "file": "markdown-it.js",
+      "fileHash": "10b50ba3",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
